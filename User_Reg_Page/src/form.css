@@ -1,0 +1,42 @@
+body{
+    margin-top: 50px;
+}
+.formcontainer{
+     height:500px;
+     width:450px;
+     border:2px solid black;
+     justify-content: center;
+     margin: auto;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+}
+
+.formcomponent{
+     height:400px;
+     width:600px;
+     justify-content: center;
+     margin: auto;
+     margin-top: 50px;
+     margin-left:100px;
+}
+
+.heading{
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.detailscontainer{
+      height:550px;
+     width: 450px;
+     border:2px solid black;
+     justify-content: center;
+     margin: auto;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+}
+
+.details{
+    margin-left: 30px;
+}
